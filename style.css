@@ -1,0 +1,105 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #001A00;
+  font-family: 'Orbitron', sans-serif;
+  color: #00FF99;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid #00FFFF;
+  box-shadow: 0 0 15px #00FF99;
+  display: block;
+  margin: 0 auto 15px;
+  object-fit: cover;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 50px 20px 20px;
+}
+.header h1 {
+  font-size: 3rem;
+  color: #00FFFF;
+}
+.header p {
+  font-size: 1.2rem;
+  color: #00FF99;
+}
+
+/* Container for all cards */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px 0;
+}
+
+/* Card Style */
+.card {
+  background: rgba(0, 26, 0, 0.8);
+  border: 1px solid #00FF99;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 0 15px #00FF99;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00FFFF;
+}
+
+/* Text Inside Cards */
+.card h2 {
+  color: #00FFFF;
+  margin-bottom: 15px;
+}
+.card p, .card li {
+  line-height: 1.5;
+  color: #CCFFDD;
+}
+.card ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+/* Project sub-sections */
+.project {
+  background: rgba(0, 255, 153, 0.1);
+  border: 1px solid #00FF99;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/* Links */
+a {
+  color: #00FFFF;
+  text-decoration: none;
+}
+a:hover {
+  text-shadow: 0 0 8px #00FFFF;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #00FF99;
+  border-top: 1px solid #00FF99;
+  width: 100%;
+  margin-top: 20px;
+}
